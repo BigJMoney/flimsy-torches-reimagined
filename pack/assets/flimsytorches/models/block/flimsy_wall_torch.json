@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:block/torch/torch_wall",
+  "render_type": "minecraft:cutout"
+}
