@@ -1,0 +1,14 @@
+# Normalize text for consistent diffs across platforms.
+* text=auto eol=lf
+
+# Keep Windows PowerShell and batch scripts convenient to run locally.
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Preserve binary resources without text conversion.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ogg binary
+*.zip binary
