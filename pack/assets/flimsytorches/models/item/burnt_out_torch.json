@@ -1,0 +1,35 @@
+{
+	"parent": "minecraft:item/torch",
+	"textures": {
+		"flimsy_burnt_out": "flimsytorches:block/burnt_out_torch",
+		"flimsy_smoldering": "flimsytorches:block/smoldering_torch"
+	},
+	"elements": [
+		{
+			"name": "ash_cube",
+			"from": [7, 4, 7],
+			"to": [9, 6, 9],
+			"shade": true,
+			"faces": {
+				"north": { "uv": [7, 12, 9, 14], "texture": "#flimsy_burnt_out" },
+				"east": { "uv": [9, 12, 7, 14], "texture": "#flimsy_burnt_out" },
+				"south": { "uv": [7, 12, 9, 14], "texture": "#flimsy_burnt_out" },
+				"west": { "uv": [9, 12, 7, 14], "texture": "#flimsy_burnt_out" },
+				"up":   { "uv": [ 7,  12, 9,  14 ], "texture": "#flimsy_burnt_out" }
+			}
+		},
+		{
+			"name": "wood",
+			"from": [7, 0, 7],
+			"to": [9, 4, 9],
+			"shade": true,
+			"faces": {
+				"north": { "uv": [7, 12, 9, 16], "texture": "#flimsy_smoldering" },
+				"east": { "uv": [7, 12, 9, 16], "texture": "#flimsy_smoldering" },
+				"south": { "uv": [7, 12, 9, 16], "texture": "#flimsy_smoldering" },
+				"west": { "uv": [7, 12, 9, 16], "texture": "#flimsy_smoldering" },
+				"down": { "uv": [ 7, 14, 9, 16 ], "texture": "#flimsy_smoldering" }
+			}
+		}
+	]
+}
