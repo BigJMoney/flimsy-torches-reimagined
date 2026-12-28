@@ -8,8 +8,18 @@ See [Changelog](CHANGELOG.md) for dev status
 
 ## Mods and Versions Required
 
-Flimsy Torches: 1.1.5.0
-Torches Reimagined: 1.7.2
+Flimsy Torches: 1.1.5.0 / Torches Reimagined: 1.7.2
+
+## AI Disclaimer
+
+AI tooling was used in this project for these tasks:
+
+- Construct an initial pack framework template
+- As an oracle / reference for learning Minecraft development concepts
+- To solve some trig calculations
+- For pre-commit change reviews of my changes
+
+AI was not used to create or submit its own project contributions, or to fix bugs
 
 ## Credits and licensing
 
