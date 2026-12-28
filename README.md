@@ -1,14 +1,21 @@
 # Flimsy Torches Reimagined
 
-A Minecraft compat resource pack for *Flimsy Torches* and *Torches Reimagined*.
+This is a resource pack that makes the torches from the *Torches Reimagined* 
+resource pack compatible with the *Flimsy Torches* mod. Without this resource
+pack, only the standard Minecraft torch will benefit from the improved 
+visuals of Torches Reimagined.
 
-For Minecraft 1.21.1 & NeoForge
+With this compat pack, all four variants from Flimsy Torches have the 
+improved visuals. That includes standing, wall-mounted and held torches.
 
-See [Changelog](CHANGELOG.md) for dev status
+For Minecraft 1.21.1 & NeoForge. I may be open to official support for
+Forge 1.20.1 if there is enough interest, even though I've never played
+that version myself.
 
 ## Mods and Versions Required
 
-Flimsy Torches: 1.1.5.0 / Torches Reimagined: 1.7.2
+- Flimsy Torches (mod): 1.1.5.0
+- Torches Reimagined (resource pack): 1.7.2
 
 ## AI Disclaimer
 
