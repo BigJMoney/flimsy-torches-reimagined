@@ -1,9 +1,8 @@
 AI Usage Scope:
 
 - Assist with initializing resource pack / project structure and project logistics
-- Knowledge base
-- General project advice
-- Assistance of human-designed plans
+- Reviewing human-designed plans and work
+- Answering questions to assist in Minecraft development learning
 
 Rules:
 

@@ -18,8 +18,10 @@ AI tooling was used in this project for these tasks:
 - As an oracle / reference for learning Minecraft development concepts
 - To solve some trig calculations
 - For pre-commit change reviews of my changes
+- Create the current pack icon
 
-AI was not used to create or submit its own project contributions, or to fix bugs
+AI was not used to create or submit its own project artifacts / contributions 
+(other than the icon), or to fix bugs
 
 ## Credits and licensing
 
